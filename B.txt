@@ -1,2 +1,6 @@
 my name is prince and i am a java developer 
-i lean java core,advance java,hibernate,Spring,Spring boot,Spring mvc,Spring Security,Spring Data JPA
+i lean java core,advance java,hibernate,Spring,Spring boot,Spring mvc,Spring Security,Spring Data JPA.
+my next move is to learn Database,and Mysql from start to end 
+also java 8}
+and working with Streams
+
